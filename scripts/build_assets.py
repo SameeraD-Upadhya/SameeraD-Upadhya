@@ -144,13 +144,17 @@ def cursor(x, y, size, anim, t0):
 
 # ---------------------------------------------------------------- avatar
 def avatar_data_uri():
+    local = ROOT / f"{USER}.png"
+    if local.exists():
+        data = local.read_bytes()
+        return f"data:image/png;base64,{base64.b64encode(data).decode()}"
     try:
         req = urllib.request.Request(f"https://github.com/{USER}.png?size=272",
                                      headers={"User-Agent": "profile-assets-builder"})
         with urllib.request.urlopen(req, timeout=20) as r:
             mime = r.headers.get_content_type()
             data = r.read()
-        if not mime.startswith("image/") or len(data) > 200_000:
+        if not mime.startswith("image/") or len(data) > 500_000:
             return None
         return f"data:{mime};base64,{base64.b64encode(data).decode()}"
     except Exception as exc:  # network failure -> monogram fallback
