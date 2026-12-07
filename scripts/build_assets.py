@@ -41,7 +41,7 @@ INTERESTS = [
 ]
 SECTIONS = [
     ("about", "cat about.md"),
-    ("interests", "cat interests.conf"),
+    ("interests", "cat currently_exploring.conf"),
     ("projects", "ls projects/"),
     ("stack", "cat stack.toml"),
     ("stats", "./stats.sh"),
@@ -81,7 +81,8 @@ def svg(w, h, body, title, desc):
 
 
 def glass_rect(x, y, w, h, r=16, rim=True, shine_h=None):
-    s = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="url(#glass)"/>'
+    s = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{C["bg2"]}"/>'
+         f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="url(#glass)"/>')
     s += (f'<rect x="{x}" y="{y}" width="{w}" height="{shine_h or round(h * 0.45)}" '
           f'rx="{r}" fill="url(#shine)"/>')
     if rim:
@@ -328,12 +329,24 @@ def footer():
 
 
 # ---------------------------------------------------------------- chips + cards
-def chip(label):
-    W, H = 180, 44
-    b = glass_rect(1, 1, W - 2, H - 2, 12)
-    b += (f'<text x="{W / 2}" y="28" text-anchor="middle" font-family="{MONO}" font-size="16" '
-          f'fill="{C["silver"]}"><tspan fill="{C["cyan"]}">$ </tspan>open {esc(label)}</text>')
-    return svg(W, H, b, f"Open {label}", f"Link button: open {label}")
+def glyph(slug, x, y):
+    cy = C["cyan"]
+    if slug == "email":
+        return (f'<rect x="{x}" y="{y + 4}" width="22" height="16" rx="3" fill="none" stroke="{cy}" stroke-width="1.8"/>'
+                f'<path d="M{x + 2} {y + 7} L{x + 11} {y + 14} L{x + 20} {y + 7}" fill="none" stroke="{cy}" '
+                f'stroke-width="1.8" stroke-linejoin="round"/>')
+    mono = {"github": "GH", "linkedin": "in", "instagram": "IG"}[slug]
+    return (f'<rect x="{x}" y="{y + 2}" width="22" height="20" rx="6" fill="none" stroke="{cy}" stroke-width="1.6"/>'
+            f'<text x="{x + 11}" y="{y + 16.5}" text-anchor="middle" font-family="{MONO}" font-size="12" '
+            f'font-weight="700" fill="{cy}">{mono}</text>')
+
+
+def chip(slug):
+    W, H = 210, 44
+    b = glass_rect(1, 1, W - 2, H - 2, 12) + glyph(slug, 14, 10)
+    b += (f'<text x="46" y="28" font-family="{MONO}" font-size="16" fill="{C["silver"]}">'
+          f'<tspan fill="{C["cyan"]}">$ </tspan>open {esc(slug)}</text>')
+    return svg(W, H, b, f"Open {slug}", f"Link button with icon: open {slug}")
 
 
 def card(p):
@@ -374,6 +387,60 @@ def inject(md):
         f.write_text(head + a + "\n" + md + "\n" + z + tail, encoding="utf-8")
 
 
+# ---------------------------------------------------------------- tech stack (full inventory)
+TECH = {
+    "Programming Languages": ["C", "C++", "C#", "Java", "Python", "JavaScript", "TypeScript",
+                              "PHP", "Perl", "Ruby", "Rust", "R", "Dart", "PowerShell"],
+    "Frontend": ["HTML5", "CSS3", "React", "React Native", "Flutter", "Tailwind CSS", "Vite"],
+    "Backend": ["Node.js", ".NET"],
+    "Databases": ["MongoDB", "MySQL"],
+    "Cloud & Deployment": ["Firebase", "Vercel", "Render", "Netlify"],
+    "Data & Analytics": ["NumPy", "Pandas", "Matplotlib", "Power BI"],
+    "Developer Tools": ["Git", "GitHub", "Windows Terminal", "Markdown"],
+    "UI/UX & Design": ["Figma", "Canva"],
+}
+
+
+def load_used():
+    p = ROOT / "data" / "stack_usage.json"
+    return {u.lower() for u in json.loads(p.read_text(encoding="utf-8"))} if p.exists() else set()
+
+
+def stack_panel():
+    used = load_used()
+    W, pad, gap, ch = 720, 24, 10, 32
+    els, y = [], pad + 4
+    for cat, items in TECH.items():
+        els.append(f'<text x="{pad}" y="{y + 14}" font-family="{MONO}" font-size="15" '
+                   f'fill="{C["muted"]}">// {esc(cat.lower())}</text>')
+        y += 26
+        x = pad
+        for it in items:
+            w = round(len(it) * 9.2 + 36)
+            if x + w > W - pad:
+                x, y = pad, y + ch + gap
+            on = it.lower() in used
+            stroke, sop = (C["cyan"], .65) if on else ("#fff", .12)
+            dot = (f'<circle cx="{x + 15}" cy="{y + ch / 2}" r="3.5" fill="{C["cyan"]}"/>' if on else
+                   f'<circle cx="{x + 15}" cy="{y + ch / 2}" r="3" fill="none" stroke="{C["muted"]}" stroke-opacity=".7"/>')
+            els.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ch}" rx="10" fill="{C["elev"]}" '
+                       f'fill-opacity=".7" stroke="{stroke}" stroke-opacity="{sop}"/>{dot}'
+                       f'<text x="{x + 28}" y="{y + 21}" font-family="{MONO}" font-size="15" '
+                       f'fill="{C["silver"]}">{esc(it)}</text>')
+            x += w + gap
+        y += ch + 18
+    if used:
+        els.append(f'<text x="{pad}" y="{y + 12}" font-family="{MONO}" font-size="15" fill="{C["muted"]}">'
+                   f'<tspan fill="{C["cyan"]}">●</tspan> seen in my public repositories   ○ in my toolbox</text>')
+        y += 30
+    H = y + 8
+    flat = [i for v in TECH.values() for i in v]
+    return svg(W, H, glass_rect(2, 2, W - 4, H - 4, 18) + "".join(els), "Tech stack",
+               "Toolbox by category. " + "; ".join(f"{k}: {', '.join(v)}" for k, v in TECH.items())
+               + (". Filled dots mark technologies found in public repositories." if used else "")
+               + f" ({len(flat)} total)")
+
+
 def main():
     avatar = avatar_data_uri()
     write("hero.svg", hero(True, avatar))
@@ -384,6 +451,7 @@ def main():
     write("interests.svg", interests())
     write("cta.svg", panel(CTA, "Contact", " ".join(CTA)))
     write("footer.svg", footer())
+    write("stack.svg", stack_panel())
     for slug in ("github", "linkedin", "instagram", "email"):
         write(f"chip-{slug}.svg", chip(slug))
     pj = ROOT / "data" / "projects.json"

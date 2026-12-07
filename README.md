@@ -21,7 +21,7 @@
 
 <br>
 
-<img src="assets/header-interests.svg" alt="Section 2: interests" width="100%">
+<img src="assets/header-interests.svg" alt="Section 2: currently exploring" width="100%">
 <img src="assets/interests.svg" alt="Interests: Cybersecurity and digital forensics; artificial intelligence and intelligent systems; full-stack web development; algorithms and problem solving; data analysis and visualization; technology for real-world and social-impact problems; cloud and modern application architectures. Loop: Learn, Build, Experiment, Improve." width="100%">
 
 <br>
@@ -38,28 +38,7 @@
 
 <img src="assets/header-stack.svg" alt="Section 4: tech stack" width="100%">
 
-<!--ACTIVE-STACK:START-->
-<p align="center">
-  <b><code>Active in my repositories</code></b><br>
-  <img src="https://skillicons.dev/icons?i=ts,js,py&theme=dark&perline=7" alt="Languages most used across my public repositories">
-</p>
-<!--ACTIVE-STACK:END-->
-
-<details>
-<summary><b><code>Full toolbox (inventory, not proficiency)</code></b></summary>
-<br>
-
-<table>
-  <tr><td><code>Languages</code></td><td><img src="https://skillicons.dev/icons?i=c,cs,cpp,dart,java,js,ts,py,php,perl,ruby,rust,r,powershell&theme=dark&perline=7" alt="C, C#, C++, Dart, Java, JavaScript, TypeScript, Python, PHP, Perl, Ruby, Rust, R, PowerShell"></td></tr>
-  <tr><td><code>Frontend</code></td><td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,flutter&theme=dark&perline=7" alt="HTML5, CSS3, React and React Native, Tailwind CSS, Vite, Flutter"></td></tr>
-  <tr><td><code>Backend</code></td><td><img src="https://skillicons.dev/icons?i=nodejs,dotnet&theme=dark&perline=7" alt="Node.js, .NET"></td></tr>
-  <tr><td><code>Cloud &amp; Deploy</code></td><td><img src="https://skillicons.dev/icons?i=firebase,vercel,render,netlify&theme=dark&perline=7" alt="Firebase, Vercel, Render, Netlify"></td></tr>
-  <tr><td><code>Databases</code></td><td><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark&perline=7" alt="MongoDB, MySQL"></td></tr>
-  <tr><td><code>Data</code></td><td><img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib,powerbi&theme=dark&perline=7" alt="NumPy, Pandas, Matplotlib, Power BI"></td></tr>
-  <tr><td><code>Tools &amp; Design</code></td><td><img src="https://skillicons.dev/icons?i=git,github,figma,md&theme=dark&perline=7" alt="Git, GitHub, Figma, Markdown (Canva and Windows Terminal also used)"></td></tr>
-</table>
-
-</details>
+<img src="assets/stack.svg" alt="Tech stack, 39 technologies in 8 categories. Programming languages: C, C++, C#, Java, Python, JavaScript, TypeScript, PHP, Perl, Ruby, Rust, R, Dart, PowerShell. Frontend: HTML5, CSS3, React, React Native, Flutter, Tailwind CSS, Vite. Backend: Node.js, .NET. Databases: MongoDB, MySQL. Cloud and deployment: Firebase, Vercel, Render, Netlify. Data and analytics: NumPy, Pandas, Matplotlib, Power BI. Developer tools: Git, GitHub, Windows Terminal, Markdown. UI/UX and design: Figma, Canva. Technologies with a filled dot were found in public repositories." width="100%">
 
 <br>
 

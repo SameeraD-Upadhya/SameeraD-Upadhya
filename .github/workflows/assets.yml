@@ -22,14 +22,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Refresh evidence-based stack markers
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/derive_stack_usage.py
+
       - name: Generate SVG assets
         run: python3 scripts/build_assets.py
+
+      - name: Render static PNG fallback
+        run: |
+          pip install --quiet cairosvg
+          python3 scripts/render_png.py
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets README.md
+          git add assets data README.md
           if git diff --cached --quiet; then
             echo "No changes"
           else
