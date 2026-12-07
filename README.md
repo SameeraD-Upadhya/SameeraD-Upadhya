@@ -1,26 +1,100 @@
-<h1 align="center">Hi 👋, I'm Sameera D Upadhya</h1>
-# 💫 About Me:
-👨‍💻 About Me<br>I'm an aspiring software engineer interested in building practical, scalable, and meaningful software solutions.<br><br>I enjoy working across different areas of technology, especially cybersecurity, artificial intelligence, web development, algorithms, data-driven applications, and real-world problem solving.<br><br>My approach is simple:<br><br>Learn → Build → Experiment → Improve<br><br>I like taking an idea from a problem statement and turning it into a working prototype or application while continuously learning new technologies along the way.<br><br>🔭 Currently Interested In<br>🔐 Cybersecurity & Digital Forensics<br>🤖 Artificial Intelligence & Intelligent Systems<br>🌐 Full-Stack Web Development<br>🧩 Algorithms & Problem Solving<br>📊 Data Analysis & Visualization<br>🌱 Technology for real-world and social-impact problems<br>☁️ Cloud & modern application architectures
+<div align="center">
 
+<a href="https://github.com/SameeraD-Upadhya">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.svg">
+    <img src="assets/hero.svg" alt="Terminal-style introduction. Sameera D Upadhya, aspiring software engineer focused on cybersecurity, AI and full-stack development. Building real-world applications, exploring intelligent systems, and turning ideas into meaningful technology. Learn, Build, Experiment, Improve." width="100%">
+  </picture>
+</a>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sd._.upadhya05) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sameera-d-upadhya-806886343) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sameeradupadhya05@gmail.com) 
+<a href="https://github.com/SameeraD-Upadhya"><img src="assets/chip-github.svg" alt="Open GitHub profile" height="44"></a>
+<a href="https://www.linkedin.com/in/sameera-d-upadhya-806886343"><img src="assets/chip-linkedin.svg" alt="Open LinkedIn profile" height="44"></a>
+<a href="https://instagram.com/sd._.upadhya05"><img src="assets/chip-instagram.svg" alt="Open Instagram profile" height="44"></a>
+<a href="mailto:sameeradupadhya05@gmail.com"><img src="assets/chip-email.svg" alt="Send an email" height="44"></a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Perl](https://img.shields.io/badge/perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SameeraD-Upadhya&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=SameeraD-Upadhya&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SameeraD-Upadhya&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SameeraD-Upadhya&theme=neon&no-frame=false&no-bg=false&margin-w=4)
+<br>
 
+<img src="assets/header-about.svg" alt="Section 1: about" width="100%">
+<img src="assets/about.svg" alt="I'm an aspiring software engineer who likes turning a problem statement into a working prototype. My interests span cybersecurity, artificial intelligence, full-stack web development, algorithms and data-driven applications, with a focus on practical, scalable software that solves real problems. My loop is simple: learn, build, experiment, improve." width="100%">
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=SameeraD-Upadhya&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<br>
 
----
-[![](https://komarev.com/ghpvc/?username=SameeraD-Upadhya&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="assets/header-interests.svg" alt="Section 2: interests" width="100%">
+<img src="assets/interests.svg" alt="Interests: Cybersecurity and digital forensics; artificial intelligence and intelligent systems; full-stack web development; algorithms and problem solving; data analysis and visualization; technology for real-world and social-impact problems; cloud and modern application architectures. Loop: Learn, Build, Experiment, Improve." width="100%">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br>
+
+<img src="assets/header-projects.svg" alt="Section 3: projects" width="100%">
+
+<!--PROJECTS:START-->
+<p align="center"><a href="https://github.com/SameeraD-Upadhya/VajrAstra-Kernel"><img src="assets/projects/project-1.svg" alt="VajrAstra-Kernel: VajrAstra-Kernel = Vajra (वज्र, the thunderbolt) + Astra (अस्त्र, weapon) + Kernel (the core engine). A thunderbolt-grade core that shatters scams before they land. Tagline: Strike the scam before it strikes you." width="100%"></a></p>
+<p align="center"><a href="https://github.com/SameeraD-Upadhya/Eco-Watch"><img src="assets/projects/project-2.svg" alt="Eco-Watch: A full-stack, 100% database-driven citizen environmental reporting and community monitoring platform built with React, FastAPI, and MongoDB to track complaints, log authority responses, and analyze recurring environmental hotspots." width="100%"></a></p>
+<p align="center"><a href="https://github.com/SameeraD-Upadhya/Inv-Sync"><img src="assets/projects/project-3.svg" alt="Inv-Sync: A fault-tolerant inventory-to-search synchronization engine that ensures real-time stock and price consistency across product variants using transactional outbox patterns, event-driven processing, idempotent workers, and concurrency-safe updates." width="100%"></a></p>
+<!--PROJECTS:END-->
+
+<br>
+
+<img src="assets/header-stack.svg" alt="Section 4: tech stack" width="100%">
+
+<!--ACTIVE-STACK:START-->
+<p align="center">
+  <b><code>Active in my repositories</code></b><br>
+  <img src="https://skillicons.dev/icons?i=ts,js,py&theme=dark&perline=7" alt="Languages most used across my public repositories">
+</p>
+<!--ACTIVE-STACK:END-->
+
+<details>
+<summary><b><code>Full toolbox (inventory, not proficiency)</code></b></summary>
+<br>
+
+<table>
+  <tr><td><code>Languages</code></td><td><img src="https://skillicons.dev/icons?i=c,cs,cpp,dart,java,js,ts,py,php,perl,ruby,rust,r,powershell&theme=dark&perline=7" alt="C, C#, C++, Dart, Java, JavaScript, TypeScript, Python, PHP, Perl, Ruby, Rust, R, PowerShell"></td></tr>
+  <tr><td><code>Frontend</code></td><td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,flutter&theme=dark&perline=7" alt="HTML5, CSS3, React and React Native, Tailwind CSS, Vite, Flutter"></td></tr>
+  <tr><td><code>Backend</code></td><td><img src="https://skillicons.dev/icons?i=nodejs,dotnet&theme=dark&perline=7" alt="Node.js, .NET"></td></tr>
+  <tr><td><code>Cloud &amp; Deploy</code></td><td><img src="https://skillicons.dev/icons?i=firebase,vercel,render,netlify&theme=dark&perline=7" alt="Firebase, Vercel, Render, Netlify"></td></tr>
+  <tr><td><code>Databases</code></td><td><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark&perline=7" alt="MongoDB, MySQL"></td></tr>
+  <tr><td><code>Data</code></td><td><img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib,powerbi&theme=dark&perline=7" alt="NumPy, Pandas, Matplotlib, Power BI"></td></tr>
+  <tr><td><code>Tools &amp; Design</code></td><td><img src="https://skillicons.dev/icons?i=git,github,figma,md&theme=dark&perline=7" alt="Git, GitHub, Figma, Markdown (Canva and Windows Terminal also used)"></td></tr>
+</table>
+
+</details>
+
+<br>
+
+<img src="assets/header-stats.svg" alt="Section 5: GitHub statistics" width="100%">
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=SameeraD-Upadhya&show_icons=true&hide_border=true&bg_color=0D1420&title_color=36D9F5&text_color=DCE5F2&icon_color=9B8CFF&ring_color=36D9F5&border_radius=16" alt="GitHub stats card for SameeraD-Upadhya" width="420">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=SameeraD-Upadhya&layout=compact&langs_count=8&hide_border=true&bg_color=0D1420&title_color=36D9F5&text_color=DCE5F2&border_radius=16" alt="Most used languages by repository byte share (non-fork repositories)" width="420">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=SameeraD-Upadhya&background=0D1420&ring=36D9F5&fire=9B8CFF&currStreakNum=DCE5F2&sideNums=DCE5F2&currStreakLabel=36D9F5&sideLabels=DCE5F2&dates=8995A8&stroke=1F2A3D&border=1F2A3D&hide_border=true" alt="Contribution streak: total contributions, current streak and longest streak" width="495">
+</p>
+
+<br>
+
+<img src="assets/header-snake.svg" alt="Section 6: contribution snake" width="100%">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SameeraD-Upadhya/SameeraD-Upadhya/output/snake.svg">
+  <img alt="Animated snake eating the contribution graph" src="https://raw.githubusercontent.com/SameeraD-Upadhya/SameeraD-Upadhya/output/snake-dark.svg" width="100%">
+</picture>
+
+<br>
+
+<img src="assets/header-connect.svg" alt="Section 8: connect" width="100%">
+<img src="assets/cta.svg" alt="Have a problem worth solving, or an idea that needs a prototype? Reach out and let's talk about building it." width="100%">
+
+<p align="center">
+  <a href="mailto:sameeradupadhya05@gmail.com"><img src="assets/chip-email.svg" alt="Send an email" height="44"></a>
+  <a href="https://www.linkedin.com/in/sameera-d-upadhya-806886343"><img src="assets/chip-linkedin.svg" alt="Open LinkedIn profile" height="44"></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SameeraD-Upadhya&label=PROFILE+VIEWS&color=36D9F5&labelColor=182235&style=flat-square" alt="Profile views counter">
+</p>
+
+<img src="assets/footer.svg" alt="Learn, Build, Experiment, Improve." width="100%">

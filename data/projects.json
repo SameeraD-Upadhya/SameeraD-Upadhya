@@ -1,0 +1,26 @@
+[
+  {
+    "name": "VajrAstra-Kernel",
+    "url": "https://github.com/SameeraD-Upadhya/VajrAstra-Kernel",
+    "description": "VajrAstra-Kernel = Vajra (वज्र, the thunderbolt) + Astra (अस्त्र, weapon) + Kernel (the core engine). A thunderbolt-grade core that shatters scams before they land. Tagline: Strike the scam before it strikes you.",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushed_at": "2026-12-06T11:01:42Z"
+  },
+  {
+    "name": "Eco-Watch",
+    "url": "https://github.com/SameeraD-Upadhya/Eco-Watch",
+    "description": "A full-stack, 100% database-driven citizen environmental reporting and community monitoring platform built with React, FastAPI, and MongoDB to track complaints, log authority responses, and analyze recurring environmental hotspots.",
+    "language": "JavaScript",
+    "stars": 0,
+    "pushed_at": "2026-12-03T05:37:53Z"
+  },
+  {
+    "name": "Inv-Sync",
+    "url": "https://github.com/SameeraD-Upadhya/Inv-Sync",
+    "description": "A fault-tolerant inventory-to-search synchronization engine that ensures real-time stock and price consistency across product variants using transactional outbox patterns, event-driven processing, idempotent workers, and concurrency-safe updates.",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushed_at": "2026-12-03T05:08:08Z"
+  }
+]
