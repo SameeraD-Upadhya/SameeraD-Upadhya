@@ -45,8 +45,8 @@
 <img src="assets/header-stats.svg" alt="Section 5: GitHub statistics" width="100%">
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=SameeraD-Upadhya&show_icons=true&hide_border=false&border_color=1F2A3D&bg_color=0D1420&title_color=36D9F5&text_color=DCE5F2&icon_color=9B8CFF&ring_color=36D9F5&border_radius=16" alt="GitHub stats card for SameeraD-Upadhya" height="185">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=SameeraD-Upadhya&layout=compact&langs_count=6&hide_border=false&border_color=1F2A3D&bg_color=0D1420&title_color=36D9F5&text_color=DCE5F2&border_radius=16" alt="Most used languages by repository byte share (non-fork repositories)" height="185">
+  <img src="https://github-readme-stats.shion.dev/api?username=SameeraD-Upadhya&show_icons=true&hide_border=false&border_color=1F2A3D&bg_color=0D1420&title_color=36D9F5&text_color=DCE5F2&icon_color=9B8CFF&ring_color=36D9F5&border_radius=16" alt="GitHub stats card for SameeraD-Upadhya" width="420">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=SameeraD-Upadhya&layout=compact&langs_count=6&hide_border=false&border_color=1F2A3D&bg_color=0D1420&title_color=36D9F5&text_color=DCE5F2&border_radius=16" alt="Most used languages by repository byte share (non-fork repositories)" width="420">
 </p>
 
 <p align="center">
