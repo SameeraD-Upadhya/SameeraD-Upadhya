@@ -8,6 +8,7 @@
 </a>
 
 <a href="https://github.com/SameeraD-Upadhya"><img src="assets/chip-github.svg" alt="Open GitHub profile" height="44"></a>
+<a href="https://sameerad-upadhya-portfolio.vercel.app/"><img src="assets/chip-portfolio.svg" alt="Open Portfolio website" height="44"></a>
 <a href="https://www.linkedin.com/in/sameera-d-upadhya-806886343"><img src="assets/chip-linkedin.svg" alt="Open LinkedIn profile" height="44"></a>
 <a href="https://instagram.com/sd._.upadhya05"><img src="assets/chip-instagram.svg" alt="Open Instagram profile" height="44"></a>
 <a href="mailto:sameeradupadhya05@gmail.com"><img src="assets/chip-email.svg" alt="Send an email" height="44"></a>
@@ -68,6 +69,7 @@
 <img src="assets/cta.svg" alt="Have a problem worth solving, or an idea that needs a prototype? Reach out and let's talk about building it." width="100%">
 
 <p align="center">
+  <a href="https://sameerad-upadhya-portfolio.vercel.app/"><img src="assets/chip-portfolio.svg" alt="Open Portfolio website" height="44"></a>
   <a href="mailto:sameeradupadhya05@gmail.com"><img src="assets/chip-email.svg" alt="Send an email" height="44"></a>
   <a href="https://www.linkedin.com/in/sameera-d-upadhya-806886343"><img src="assets/chip-linkedin.svg" alt="Open LinkedIn profile" height="44"></a>
 </p>

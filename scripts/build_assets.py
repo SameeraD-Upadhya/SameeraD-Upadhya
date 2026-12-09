@@ -339,7 +339,7 @@ def glyph(slug, x, y):
         return (f'<rect x="{x}" y="{y + 4}" width="22" height="16" rx="3" fill="none" stroke="{cy}" stroke-width="1.8"/>'
                 f'<path d="M{x + 2} {y + 7} L{x + 11} {y + 14} L{x + 20} {y + 7}" fill="none" stroke="{cy}" '
                 f'stroke-width="1.8" stroke-linejoin="round"/>')
-    mono = {"github": "GH", "linkedin": "in", "instagram": "IG"}[slug]
+    mono = {"github": "GH", "linkedin": "in", "instagram": "IG", "portfolio": "PF"}[slug]
     return (f'<rect x="{x}" y="{y + 2}" width="22" height="20" rx="6" fill="none" stroke="{cy}" stroke-width="1.6"/>'
             f'<text x="{x + 11}" y="{y + 16.5}" text-anchor="middle" font-family="{MONO}" font-size="12" '
             f'font-weight="700" fill="{cy}">{mono}</text>')
@@ -456,7 +456,7 @@ def main():
     write("cta.svg", panel(CTA, "Contact", " ".join(CTA)))
     write("footer.svg", footer())
     write("stack.svg", stack_panel())
-    for slug in ("github", "linkedin", "instagram", "email"):
+    for slug in ("github", "linkedin", "instagram", "email", "portfolio"):
         write(f"chip-{slug}.svg", chip(slug))
     pj = ROOT / "data" / "projects.json"
     projects = json.loads(pj.read_text(encoding="utf-8")) if pj.exists() else []
