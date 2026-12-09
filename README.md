@@ -59,8 +59,8 @@
 <img src="assets/header-snake.svg" alt="Section 6: contribution snake" width="100%">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SameeraD-Upadhya/SameeraD-Upadhya/output/snake.svg">
-  <img alt="Animated snake eating the contribution graph" src="https://raw.githubusercontent.com/SameeraD-Upadhya/SameeraD-Upadhya/output/snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg">
+  <img alt="Animated snake eating the contribution graph" src="assets/snake-dark.svg" width="100%">
 </picture>
 
 <br>

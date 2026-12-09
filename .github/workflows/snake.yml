@@ -16,9 +16,12 @@ concurrency:
 
 jobs:
   generate:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
       - name: Build snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -26,6 +29,21 @@ jobs:
           outputs: |
             dist/snake.svg?palette=github
             dist/snake-dark.svg?palette=github-dark&color_snake=#36D9F5&color_dots=#182235,#134E5E,#1B7F95,#27B3D1,#36D9F5&color_dot_border=#1F2A3D
+
+      - name: Commit snake SVGs to main
+        run: |
+          cp dist/snake.svg assets/snake.svg
+          cp dist/snake-dark.svg assets/snake-dark.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: update live contribution snake"
+            git pull --rebase origin main
+            git push
+          fi
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
