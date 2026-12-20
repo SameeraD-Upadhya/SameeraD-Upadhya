@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 175" width="560" height="175" role="img" aria-labelledby="t d"><title id="t">Contribution Streak</title><desc id="d">Total contributions, current streak, and longest streak</desc><defs>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#182235" stop-opacity=".72"/>
+  <stop offset="1" stop-color="#111827" stop-opacity=".94"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#36D9F5" stop-opacity=".55"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".08"/>
+  <stop offset="1" stop-color="#9B8CFF" stop-opacity=".55"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="ringg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#36D9F5"/>
+  <stop offset="1" stop-color="#9B8CFF"/>
+</linearGradient>
+</defs><rect x="1.5" y="1.5" width="557" height="172" rx="16" fill="#0D1420"/><rect x="1.5" y="1.5" width="557" height="172" rx="16" fill="url(#glass)"/><rect x="1.5" y="1.5" width="557" height="74" rx="16" fill="url(#shine)"/><rect x="1.5" y="1.5" width="557" height="172" rx="16" fill="none" stroke="url(#rim)" stroke-width="1.2"/><line x1="186" y1="28" x2="186" y2="147" stroke="#1F2A3D" stroke-width="1.2"/><line x1="374" y1="28" x2="374" y2="147" stroke="#1F2A3D" stroke-width="1.2"/><text x="93" y="74" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#DCE5F2">351</text><text x="93" y="106" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#DCE5F2">Total Contributions</text><text x="93" y="132" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#8995A8">Apr 25, 2026 - Present</text><circle cx="280" cy="66" r="36" fill="none" stroke="url(#ringg)" stroke-width="4.5"/><circle cx="280" cy="30" r="10" fill="#0D1420"/><path d="M280 23 C285 28 286 33 280 36 C274 33 275 28 280 23 Z" fill="#9B8CFF"/><text x="280" y="75" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#DCE5F2">4</text><text x="280" y="128" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#36D9F5">Current Streak</text><text x="280" y="150" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#8995A8">Dec 16 - Dec 19</text><text x="467" y="74" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#DCE5F2">6</text><text x="467" y="106" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#DCE5F2">Longest Streak</text><text x="467" y="132" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#8995A8">Nov 16 - Nov 21</text></svg>
