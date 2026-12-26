@@ -54,5 +54,6 @@ jobs:
             echo "No changes"
           else
             git commit -m "chore: regenerate profile assets"
+            git pull --rebase -X theirs origin main
             git push
           fi
