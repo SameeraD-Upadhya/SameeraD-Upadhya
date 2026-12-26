@@ -410,39 +410,85 @@ def load_used():
     return {u.lower() for u in json.loads(p.read_text(encoding="utf-8"))} if p.exists() else set()
 
 
+def load_stack_meta():
+    p = ROOT / "data" / "stack_meta.json"
+    if not p.exists():
+        return None
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+        counts = {k.lower(): int(v) for k, v in (data.get("counts") or {}).items()}
+        categories = data.get("categories") if isinstance(data.get("categories"), dict) else None
+        return {
+            "repo_count": int(data.get("repo_count", 0)),
+            "counts": counts,
+            "categories": categories,
+        }
+    except Exception:
+        return None
+
+
 def stack_panel():
     used = load_used()
+    meta = load_stack_meta()
+    counts = meta["counts"] if meta else {}
+    dynamic_cats = meta["categories"] if meta and meta.get("categories") else None
     W, pad, gap, ch = 720, 24, 10, 32
     els, y = [], pad + 4
-    for cat, items in TECH.items():
+    total_items = 0
+    desc_parts = []
+
+    if dynamic_cats:
+        cat_entries = [
+            (cat, [(x["name"], int(x.get("count", 0))) for x in items])
+            for cat, items in dynamic_cats.items()
+            if items
+        ]
+    else:
+        cat_entries = [
+            (cat, [(it, counts.get(it.lower(), 0) if it.lower() in used else 0) for it in items])
+            for cat, items in TECH.items()
+        ]
+
+    for cat, items in cat_entries:
         els.append(f'<text x="{pad}" y="{y + 14}" font-family="{MONO}" font-size="15" '
                    f'fill="{C["muted"]}">// {esc(cat.lower())}</text>')
         y += 26
         x = pad
-        for it in items:
-            w = round(len(it) * 9.2 + 36)
+        desc_parts.append(f"{cat}: {', '.join(name for name, _ in items)}")
+        for it, cnt in items:
+            total_items += 1
+            on = True if dynamic_cats else (it.lower() in used)
+            badge_txt = f" {cnt}" if (on and cnt > 0) else ""
+            w = round((len(it) + len(badge_txt)) * 9.2 + 36)
             if x + w > W - pad:
                 x, y = pad, y + ch + gap
-            on = it.lower() in used
             stroke, sop = (C["cyan"], .65) if on else ("#fff", .12)
             dot = (f'<circle cx="{x + 15}" cy="{y + ch / 2}" r="3.5" fill="{C["cyan"]}"/>' if on else
                    f'<circle cx="{x + 15}" cy="{y + ch / 2}" r="3" fill="none" stroke="{C["muted"]}" stroke-opacity=".7"/>')
+            badge = (f'<tspan fill="{C["muted"]}" font-size="12"> {cnt}</tspan>' if (on and cnt > 0) else "")
             els.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ch}" rx="10" fill="{C["elev"]}" '
                        f'fill-opacity=".7" stroke="{stroke}" stroke-opacity="{sop}"/>{dot}'
                        f'<text x="{x + 28}" y="{y + 21}" font-family="{MONO}" font-size="15" '
-                       f'fill="{C["silver"]}">{esc(it)}</text>')
+                       f'fill="{C["silver"]}">{esc(it)}{badge}</text>')
             x += w + gap
         y += ch + 18
-    if used:
-        els.append(f'<text x="{pad}" y="{y + 12}" font-family="{MONO}" font-size="15" fill="{C["muted"]}">'
-                   f'<tspan fill="{C["cyan"]}">●</tspan> seen in my public repositories   ○ in my toolbox</text>')
+
+    if dynamic_cats and meta and meta["repo_count"] > 0:
+        legend = (f'<tspan fill="{C["cyan"]}">●</tspan> auto-detected across '
+                  f'{meta["repo_count"]} active public repos  ·  {total_items} technologies  ·  number = repos')
+        els.append(f'<text x="{pad}" y="{y + 12}" font-family="{MONO}" font-size="13.5" fill="{C["muted"]}">'
+                   f'{legend}</text>')
         y += 30
+    elif used:
+        legend = f'<tspan fill="{C["cyan"]}">●</tspan> seen in my public repositories   ○ in my toolbox'
+        els.append(f'<text x="{pad}" y="{y + 12}" font-family="{MONO}" font-size="14" fill="{C["muted"]}">'
+                   f'{legend}</text>')
+        y += 30
+
     H = y + 8
-    flat = [i for v in TECH.values() for i in v]
     return svg(W, H, glass_rect(2, 2, W - 4, H - 4, 18) + "".join(els), "Tech stack",
-               "Toolbox by category. " + "; ".join(f"{k}: {', '.join(v)}" for k, v in TECH.items())
-               + (". Filled dots mark technologies found in public repositories." if used else "")
-               + f" ({len(flat)} total)")
+               "Auto-detected tech stack by category. " + "; ".join(desc_parts)
+               + f" ({total_items} total)")
 
 
 def main():
@@ -458,6 +504,8 @@ def main():
     write("stack.svg", stack_panel())
     for slug in ("github", "linkedin", "instagram", "email", "portfolio"):
         write(f"chip-{slug}.svg", chip(slug))
+    for old_svg in (OUT / "projects").glob("project-*.svg"):
+        old_svg.unlink()
     pj = ROOT / "data" / "projects.json"
     projects = json.loads(pj.read_text(encoding="utf-8")) if pj.exists() else []
     md = []

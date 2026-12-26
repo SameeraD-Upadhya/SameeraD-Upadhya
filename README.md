@@ -30,9 +30,9 @@
 <img src="assets/header-projects.svg" alt="Section 3: projects" width="100%">
 
 <!--PROJECTS:START-->
-<p align="center"><a href="https://github.com/SameeraD-Upadhya/VajrAstra-Kernel"><img src="assets/projects/project-1.svg" alt="VajrAstra-Kernel: VajrAstra-Kernel = Vajra (वज्र, the thunderbolt) + Astra (अस्त्र, weapon) + Kernel (the core engine). A thunderbolt-grade core that shatters scams before they land. Tagline: Strike the scam before it strikes you." width="100%"></a></p>
-<p align="center"><a href="https://github.com/SameeraD-Upadhya/Eco-Watch"><img src="assets/projects/project-2.svg" alt="Eco-Watch: A full-stack, 100% database-driven citizen environmental reporting and community monitoring platform built with React, FastAPI, and MongoDB to track complaints, log authority responses, and analyze recurring environmental hotspots." width="100%"></a></p>
-<p align="center"><a href="https://github.com/SameeraD-Upadhya/Inv-Sync"><img src="assets/projects/project-3.svg" alt="Inv-Sync: A fault-tolerant inventory-to-search synchronization engine that ensures real-time stock and price consistency across product variants using transactional outbox patterns, event-driven processing, idempotent workers, and concurrency-safe updates." width="100%"></a></p>
+<p align="center"><a href="https://github.com/SameeraD-Upadhya/PacketScribe"><img src="assets/projects/project-1.svg" alt="PacketScribe: An offline PCAPng parser written in C/C++ that extracts TCP handshake latency, retransmissions, and DNS resolution delays into clean visual diagnostic reports." width="100%"></a></p>
+<p align="center"><a href="https://github.com/SameeraD-Upadhya/Disk_Pulse"><img src="assets/projects/project-2.svg" alt="Disk_Pulse: ⚙️ Native Windows storage diagnostics for real-time process I/O telemetry, NVMe/HDD performance monitoring, and disk activity correlation. 📊 Built around Win32 APIs and PDH, featuring lightweight, read-only system profiling, transparent measurements, and RAM-based session history—without benchmarks, cleanup, or system modifications. 🛡️" width="100%"></a></p>
+<p align="center"><a href="https://github.com/SameeraD-Upadhya/Eco-Watch"><img src="assets/projects/project-3.svg" alt="Eco-Watch: A full-stack, 100% database-driven citizen environmental reporting and community monitoring platform built with React, FastAPI, and MongoDB to track complaints, log authority responses, and analyze recurring environmental hotspots." width="100%"></a></p>
 <!--PROJECTS:END-->
 
 <br>

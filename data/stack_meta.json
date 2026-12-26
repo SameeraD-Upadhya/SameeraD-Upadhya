@@ -1,0 +1,58 @@
+{
+  "repo_count": 12,
+  "total_tech": 18,
+  "counts": {
+    "C": 1,
+    "C++": 1,
+    "CSS3": 8,
+    "Git": 12,
+    "GitHub": 12,
+    "HTML5": 7,
+    "JavaScript": 8,
+    "Markdown": 10,
+    "Matplotlib": 1,
+    "MongoDB": 2,
+    "Node.js": 7,
+    "PowerShell": 3,
+    "Python": 5,
+    "React": 7,
+    "Tailwind CSS": 7,
+    "TypeScript": 4,
+    "Vercel": 4,
+    "Vite": 6
+  },
+  "categories": {
+    "Programming Languages": [
+      { "name": "JavaScript", "count": 8 },
+      { "name": "Python", "count": 5 },
+      { "name": "TypeScript", "count": 4 },
+      { "name": "PowerShell", "count": 3 },
+      { "name": "C", "count": 1 },
+      { "name": "C++", "count": 1 }
+    ],
+    "Frontend": [
+      { "name": "CSS3", "count": 8 },
+      { "name": "HTML5", "count": 7 },
+      { "name": "React", "count": 7 },
+      { "name": "Tailwind CSS", "count": 7 },
+      { "name": "Vite", "count": 6 }
+    ],
+    "Backend": [
+      { "name": "Node.js", "count": 7 }
+    ],
+    "Databases": [
+      { "name": "MongoDB", "count": 2 }
+    ],
+    "Cloud & DevOps": [
+      { "name": "Vercel", "count": 4 }
+    ],
+    "Data & AI": [
+      { "name": "Matplotlib", "count": 1 }
+    ],
+    "Developer Tools": [
+      { "name": "Git", "count": 12 },
+      { "name": "GitHub", "count": 12 },
+      { "name": "Markdown", "count": 10 }
+    ]
+  }
+}
