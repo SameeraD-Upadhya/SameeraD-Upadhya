@@ -1,58 +1,194 @@
 {
   "repo_count": 12,
-  "total_tech": 18,
+  "total_tech": 34,
   "counts": {
     "C": 1,
     "C++": 1,
+    "CMake": 1,
     "CSS3": 8,
+    "Docker": 1,
+    "ESLint": 3,
+    "FastAPI": 3,
+    "Framer Motion": 4,
     "Git": 12,
     "GitHub": 12,
+    "GitHub Actions": 4,
     "HTML5": 7,
     "JavaScript": 8,
     "Markdown": 10,
     "Matplotlib": 1,
     "MongoDB": 2,
+    "Next.js": 1,
     "Node.js": 7,
+    "Playwright": 1,
+    "PostgreSQL": 1,
     "PowerShell": 3,
+    "Prettier": 1,
+    "Pydantic": 2,
+    "Pytest": 2,
     "Python": 5,
     "React": 7,
+    "Shell": 5,
     "Tailwind CSS": 7,
     "TypeScript": 4,
+    "Uvicorn": 3,
     "Vercel": 4,
-    "Vite": 6
+    "Vite": 6,
+    "Vitest": 2,
+    "Zustand": 2
   },
   "categories": {
     "Programming Languages": [
-      { "name": "JavaScript", "count": 8 },
-      { "name": "Python", "count": 5 },
-      { "name": "TypeScript", "count": 4 },
-      { "name": "PowerShell", "count": 3 },
-      { "name": "C", "count": 1 },
-      { "name": "C++", "count": 1 }
+      {
+        "name": "JavaScript",
+        "count": 8
+      },
+      {
+        "name": "Python",
+        "count": 5
+      },
+      {
+        "name": "Shell",
+        "count": 5
+      },
+      {
+        "name": "TypeScript",
+        "count": 4
+      },
+      {
+        "name": "PowerShell",
+        "count": 3
+      },
+      {
+        "name": "C",
+        "count": 1
+      },
+      {
+        "name": "C++",
+        "count": 1
+      }
     ],
     "Frontend": [
-      { "name": "CSS3", "count": 8 },
-      { "name": "HTML5", "count": 7 },
-      { "name": "React", "count": 7 },
-      { "name": "Tailwind CSS", "count": 7 },
-      { "name": "Vite", "count": 6 }
+      {
+        "name": "CSS3",
+        "count": 8
+      },
+      {
+        "name": "HTML5",
+        "count": 7
+      },
+      {
+        "name": "React",
+        "count": 7
+      },
+      {
+        "name": "Tailwind CSS",
+        "count": 7
+      },
+      {
+        "name": "Vite",
+        "count": 6
+      },
+      {
+        "name": "Framer Motion",
+        "count": 4
+      },
+      {
+        "name": "Zustand",
+        "count": 2
+      },
+      {
+        "name": "Next.js",
+        "count": 1
+      }
     ],
     "Backend": [
-      { "name": "Node.js", "count": 7 }
+      {
+        "name": "Node.js",
+        "count": 7
+      },
+      {
+        "name": "FastAPI",
+        "count": 3
+      },
+      {
+        "name": "Uvicorn",
+        "count": 3
+      },
+      {
+        "name": "Pydantic",
+        "count": 2
+      }
     ],
     "Databases": [
-      { "name": "MongoDB", "count": 2 }
+      {
+        "name": "MongoDB",
+        "count": 2
+      },
+      {
+        "name": "PostgreSQL",
+        "count": 1
+      }
     ],
     "Cloud & DevOps": [
-      { "name": "Vercel", "count": 4 }
+      {
+        "name": "GitHub Actions",
+        "count": 4
+      },
+      {
+        "name": "Vercel",
+        "count": 4
+      },
+      {
+        "name": "Docker",
+        "count": 1
+      }
     ],
     "Data & AI": [
-      { "name": "Matplotlib", "count": 1 }
+      {
+        "name": "Matplotlib",
+        "count": 1
+      }
+    ],
+    "Testing & Tooling": [
+      {
+        "name": "ESLint",
+        "count": 3
+      },
+      {
+        "name": "Pytest",
+        "count": 2
+      },
+      {
+        "name": "Vitest",
+        "count": 2
+      },
+      {
+        "name": "Playwright",
+        "count": 1
+      },
+      {
+        "name": "Prettier",
+        "count": 1
+      }
     ],
     "Developer Tools": [
-      { "name": "Git", "count": 12 },
-      { "name": "GitHub", "count": 12 },
-      { "name": "Markdown", "count": 10 }
+      {
+        "name": "Git",
+        "count": 12
+      },
+      {
+        "name": "GitHub",
+        "count": 12
+      },
+      {
+        "name": "Markdown",
+        "count": 10
+      },
+      {
+        "name": "CMake",
+        "count": 1
+      }
     ]
   }
 }
