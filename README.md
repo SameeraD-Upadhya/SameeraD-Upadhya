@@ -30,9 +30,9 @@
 <img src="assets/header-projects.svg" alt="Section 3: projects" width="100%">
 
 <!--PROJECTS:START-->
-<p align="center"><a href="https://github.com/SameeraD-Upadhya/PacketScribe"><img src="assets/projects/project-1.svg" alt="PacketScribe: An offline PCAPng parser written in C/C++ that extracts TCP handshake latency, retransmissions, and DNS resolution delays into clean visual diagnostic reports." width="100%"></a></p>
+<p align="center"><a href="https://github.com/SameeraD-Upadhya/Dell-Alienware_AWCC"><img src="assets/projects/project-1.svg" alt="Dell-Alienware_AWCC: ⚙️ An open-source, lightweight, cross-platform alternative to Alienware Command Center, featuring real-time hardware telemetry, thermal regulation, fan orchestration, power management, and configurable performance profiles for Dell G-Series and Alienware laptops. 🚀" width="100%"></a></p>
 <p align="center"><a href="https://github.com/SameeraD-Upadhya/Disk_Pulse"><img src="assets/projects/project-2.svg" alt="Disk_Pulse: ⚙️ Native Windows storage diagnostics for real-time process I/O telemetry, NVMe/HDD performance monitoring, and disk activity correlation. 📊 Built around Win32 APIs and PDH, featuring lightweight, read-only system profiling, transparent measurements, and RAM-based session history—without benchmarks, cleanup, or system modifications. 🛡️" width="100%"></a></p>
-<p align="center"><a href="https://github.com/SameeraD-Upadhya/Eco-Watch"><img src="assets/projects/project-3.svg" alt="Eco-Watch: A full-stack, 100% database-driven citizen environmental reporting and community monitoring platform built with React, FastAPI, and MongoDB to track complaints, log authority responses, and analyze recurring environmental hotspots." width="100%"></a></p>
+<p align="center"><a href="https://github.com/SameeraD-Upadhya/PacketScribe"><img src="assets/projects/project-3.svg" alt="PacketScribe: An offline PCAPng parser written in C/C++ that extracts TCP handshake latency, retransmissions, and DNS resolution delays into clean visual diagnostic reports." width="100%"></a></p>
 <!--PROJECTS:END-->
 
 <br>

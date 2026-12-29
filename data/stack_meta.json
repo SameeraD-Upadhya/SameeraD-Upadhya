@@ -1,34 +1,35 @@
 {
-  "repo_count": 12,
-  "total_tech": 34,
+  "repo_count": 13,
+  "total_tech": 35,
   "counts": {
-    "C": 1,
+    "C": 2,
     "C++": 1,
-    "CMake": 1,
-    "CSS3": 8,
+    "CMake": 2,
+    "CSS3": 9,
     "Docker": 1,
     "ESLint": 3,
     "FastAPI": 3,
     "Framer Motion": 4,
-    "Git": 12,
-    "GitHub": 12,
-    "GitHub Actions": 4,
-    "HTML5": 7,
-    "JavaScript": 8,
-    "Markdown": 10,
+    "Git": 13,
+    "GitHub": 13,
+    "GitHub Actions": 6,
+    "Go": 1,
+    "HTML5": 8,
+    "JavaScript": 9,
+    "Markdown": 12,
     "Matplotlib": 1,
     "MongoDB": 2,
     "Next.js": 1,
     "Node.js": 7,
     "Playwright": 1,
     "PostgreSQL": 1,
-    "PowerShell": 3,
+    "PowerShell": 4,
     "Prettier": 1,
     "Pydantic": 2,
     "Pytest": 2,
     "Python": 5,
     "React": 7,
-    "Shell": 5,
+    "Shell": 6,
     "Tailwind CSS": 7,
     "TypeScript": 4,
     "Uvicorn": 3,
@@ -41,41 +42,45 @@
     "Programming Languages": [
       {
         "name": "JavaScript",
-        "count": 8
+        "count": 9
+      },
+      {
+        "name": "Shell",
+        "count": 6
       },
       {
         "name": "Python",
         "count": 5
       },
       {
-        "name": "Shell",
-        "count": 5
+        "name": "PowerShell",
+        "count": 4
       },
       {
         "name": "TypeScript",
         "count": 4
       },
       {
-        "name": "PowerShell",
-        "count": 3
-      },
-      {
         "name": "C",
-        "count": 1
+        "count": 2
       },
       {
         "name": "C++",
+        "count": 1
+      },
+      {
+        "name": "Go",
         "count": 1
       }
     ],
     "Frontend": [
       {
         "name": "CSS3",
-        "count": 8
+        "count": 9
       },
       {
         "name": "HTML5",
-        "count": 7
+        "count": 8
       },
       {
         "name": "React",
@@ -133,7 +138,7 @@
     "Cloud & DevOps": [
       {
         "name": "GitHub Actions",
-        "count": 4
+        "count": 6
       },
       {
         "name": "Vercel",
@@ -175,19 +180,19 @@
     "Developer Tools": [
       {
         "name": "Git",
-        "count": 12
+        "count": 13
       },
       {
         "name": "GitHub",
-        "count": 12
+        "count": 13
       },
       {
         "name": "Markdown",
-        "count": 10
+        "count": 12
       },
       {
         "name": "CMake",
-        "count": 1
+        "count": 2
       }
     ]
   }

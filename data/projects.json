@@ -1,26 +1,26 @@
 [
   {
+    "name": "Dell-Alienware_AWCC",
+    "url": "https://github.com/SameeraD-Upadhya/Dell-Alienware_AWCC",
+    "description": "⚙️ An open-source, lightweight, cross-platform alternative to Alienware Command Center, featuring real-time hardware telemetry, thermal regulation, fan orchestration, power management, and configurable performance profiles for Dell G-Series and Alienware laptops. 🚀",
+    "language": "Go",
+    "stars": 1,
+    "pushed_at": "2026-12-29T07:30:18Z"
+  },
+  {
+    "name": "Disk_Pulse",
+    "url": "https://github.com/SameeraD-Upadhya/Disk_Pulse",
+    "description": "⚙️ Native Windows storage diagnostics for real-time process I/O telemetry, NVMe/HDD performance monitoring, and disk activity correlation. 📊 Built around Win32 APIs and PDH, featuring lightweight, read-only system profiling, transparent measurements, and RAM-based session history—without benchmarks, cleanup, or system modifications. 🛡️",
+    "language": "C",
+    "stars": 0,
+    "pushed_at": "2026-12-28T15:29:16Z"
+  },
+  {
     "name": "PacketScribe",
     "url": "https://github.com/SameeraD-Upadhya/PacketScribe",
     "description": "An offline PCAPng parser written in C/C++ that extracts TCP handshake latency, retransmissions, and DNS resolution delays into clean visual diagnostic reports.",
     "language": "C++",
     "stars": 0,
     "pushed_at": "2026-12-25T08:24:22Z"
-  },
-  {
-    "name": "Disk_Pulse",
-    "url": "https://github.com/SameeraD-Upadhya/Disk_Pulse",
-    "description": "⚙️ Native Windows storage diagnostics for real-time process I/O telemetry, NVMe/HDD performance monitoring, and disk activity correlation. 📊 Built around Win32 APIs and PDH, featuring lightweight, read-only system profiling, transparent measurements, and RAM-based session history—without benchmarks, cleanup, or system modifications. 🛡️",
-    "language": "",
-    "stars": 0,
-    "pushed_at": "2026-12-24T10:11:06Z"
-  },
-  {
-    "name": "Eco-Watch",
-    "url": "https://github.com/SameeraD-Upadhya/Eco-Watch",
-    "description": "A full-stack, 100% database-driven citizen environmental reporting and community monitoring platform built with React, FastAPI, and MongoDB to track complaints, log authority responses, and analyze recurring environmental hotspots.",
-    "language": "JavaScript",
-    "stars": 0,
-    "pushed_at": "2026-12-17T09:01:53Z"
   }
 ]
