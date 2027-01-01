@@ -1,5 +1,13 @@
 [
   {
+    "name": "TUF-Challenge_Commit45",
+    "url": "https://github.com/SameeraD-Upadhya/TUF-Challenge_Commit45",
+    "description": "",
+    "language": "C++",
+    "stars": 0,
+    "pushed_at": "2027-01-01T04:43:46Z"
+  },
+  {
     "name": "Dell-Alienware_AWCC",
     "url": "https://github.com/SameeraD-Upadhya/Dell-Alienware_AWCC",
     "description": "⚙️ An open-source, lightweight, cross-platform alternative to Alienware Command Center, featuring real-time hardware telemetry, thermal regulation, fan orchestration, power management, and configurable performance profiles for Dell G-Series and Alienware laptops. 🚀",
@@ -14,13 +22,5 @@
     "language": "C",
     "stars": 0,
     "pushed_at": "2026-12-28T15:29:16Z"
-  },
-  {
-    "name": "PacketScribe",
-    "url": "https://github.com/SameeraD-Upadhya/PacketScribe",
-    "description": "An offline PCAPng parser written in C/C++ that extracts TCP handshake latency, retransmissions, and DNS resolution delays into clean visual diagnostic reports.",
-    "language": "C++",
-    "stars": 0,
-    "pushed_at": "2026-12-25T08:24:22Z"
   }
 ]

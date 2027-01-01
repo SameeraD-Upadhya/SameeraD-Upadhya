@@ -1,22 +1,22 @@
 {
-  "repo_count": 13,
+  "repo_count": 14,
   "total_tech": 35,
   "counts": {
     "C": 2,
-    "C++": 1,
+    "C++": 2,
     "CMake": 2,
     "CSS3": 9,
     "Docker": 1,
     "ESLint": 3,
     "FastAPI": 3,
     "Framer Motion": 4,
-    "Git": 13,
-    "GitHub": 13,
+    "Git": 14,
+    "GitHub": 14,
     "GitHub Actions": 6,
     "Go": 1,
     "HTML5": 8,
     "JavaScript": 9,
-    "Markdown": 12,
+    "Markdown": 13,
     "Matplotlib": 1,
     "MongoDB": 2,
     "Next.js": 1,
@@ -66,7 +66,7 @@
       },
       {
         "name": "C++",
-        "count": 1
+        "count": 2
       },
       {
         "name": "Go",
@@ -180,15 +180,15 @@
     "Developer Tools": [
       {
         "name": "Git",
-        "count": 13
+        "count": 14
       },
       {
         "name": "GitHub",
-        "count": 13
+        "count": 14
       },
       {
         "name": "Markdown",
-        "count": 12
+        "count": 13
       },
       {
         "name": "CMake",
